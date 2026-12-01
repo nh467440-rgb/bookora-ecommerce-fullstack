@@ -1,0 +1,25 @@
+# Dependencies & build output
+**/node_modules/
+**/dist/
+**/build/
+.vite/
+
+# Visual Studio & .NET build artifacts
+.vs/
+**/bin/
+**/obj/
+*.user
+
+# Environment & secret config files
+.env
+.env.*
+!**/.env.example
+**/appsettings.json
+**/appsettings.*.json
+!**/*.example.json
+
+# OS & temporary Office files
+.DS_Store
+Thumbs.db
+~$*
+*.log

@@ -1,0 +1,8 @@
+{
+  "name": "Bookora - Sàn Thương Mại Điện Tử & Quản Lý Sách",
+  "description": "Nền tảng thương mại điện tử chuyên biệt cho sách và truyện tranh Bookora, tích hợp phân hệ Khách hàng, Kênh người bán, Quản trị viên và Trợ lý AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bookora", "Bookora\Bookora.csproj", "{C5F8116C-FFD2-4EB9-800D-4DA161346746}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C5F8116C-FFD2-4EB9-800D-4DA161346746}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5F8116C-FFD2-4EB9-800D-4DA161346746}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5F8116C-FFD2-4EB9-800D-4DA161346746}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5F8116C-FFD2-4EB9-800D-4DA161346746}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01802E6C-2EBF-4361-8CF1-C25663BDA31B}
+	EndGlobalSection
+EndGlobal
